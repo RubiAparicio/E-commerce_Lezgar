@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!--Configuración inicial del sitio.-->
+    <meta charset = "UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lezgar</title> <!--Titulo del sitio.-->
+    <link rel="stylesheet" href="./css/main.css"> <!--Vinculación con main.css-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"><!--Importación de iconos.-->
+</head>
+<body>
+    <div class="wrapper"> <!--Contenedor principal.-->
+        <aside><!--Aquí inicia el menú lateral izquierdo.-->
+            <header>
+                <h1 class="logo">Lezgar</h1> <!--Logo del sitio.-->
+            </header>
+            <nav>
+                <ul class="menu"><!--Menú de todo el contenido.-->
+                    <li><button id="perfil" class="boton-menu boton-categoria active"><i class="bi bi-house-door"></i> Perfil de la Empresa</button></li>
+                    <li>
+                        <details class="dropdown-categorias"> <!--Menú desplegable.-->
+                            <summary class="boton-menu boton-categoria" id="todos">
+                                <i class="bi bi-hand-index-thumb-fill"></i> Todos los productos <i class="bi bi-caret-down-fill"></i>
+                            </summary>
+                            <ul> <!--Contenido del menú desplegable.-->
+                                <li><button id="playeras" class="boton-menu boton-categoria"><i class="bi bi-hand-index-thumb"></i> Playeras</button></li>
+                                <li><button id="pantalones" class="boton-menu boton-categoria"><i class="bi bi-hand-index-thumb"></i> Pantalones</button></li>
+                                <li><button id="conjuntos" class="boton-menu boton-categoria"><i class="bi bi-hand-index-thumb"></i> Conjuntos</button></li>
+                                <li><button id="vestidos" class="boton-menu boton-categoria"><i class="bi bi-hand-index-thumb"></i> Vestidos</button></li>
+                                <li><button id="accesorios" class="boton-menu boton-categoria"><i class="bi bi-hand-index-thumb"></i> Accesorios</button></li>
+                                <li><button id="zapatos" class="boton-menu boton-categoria"><i class="bi bi-hand-index-thumb"></i> Zapatos</button></li>
+                            </ul>
+                        </details>
+                    </li>
+                    <li><button id="carrito" class="boton-menu boton-categoria"><i class="bi bi-cart-fill"></i> Carrito <span id="numerito" class="numerito">0</span></button></li>
+                    <li><button id="politicas" class="boton-menu boton-categoria"><i class="bi bi-hand-index-thumb"></i> Politicas de Pago y Devoluciones</button></li>
+                    <li><button id="condiciones" class="boton-menu boton-categoria"><i class="bi bi-hand-index-thumb"></i> Condiciones de Privacidad</button></li>
+                </ul>
+            </nav>
+            <footer><!--Pie de página.-->
+                <p class="texto-footer">©2025 Lezgar Oficial</p>
+            </footer>
+        </aside>
+        <main> <!--Contenido principal.-->
+            <h2 class="titulo-principal" id="titulo-principal">Perfil de la Empresa</h2>
+            <div id="buscador-container" class="buscador-container disabled">
+                <input type="text" id="buscador" placeholder="Buscar productos..."> <i class="bi bi-search"></i>
+            </div>
+            <div id="contenedor-productos" class="contenedor-productos">
+                <!-- Se cargan todos los productos.-->
+            </div>
+            <!-- Carrito -->
+            <div class="contenedor-carrito disabled" id="contenedor-carrito">
+                <p class="carrito-vacio" id="carrito-vacio">Tu carrito está vacío. <i class="bi bi-emoji-frown"></i></p><!--Mensaje cuando el carrito está vacío.-->
+                <div class="carrito-productos disabled" id="carrito-productos"></div> <!--Contenedor de productos en carrito.-->
+                <div class="carrito-acciones disabled" id="carrito-acciones">
+                    <div class="carrito-acciones-derecha">
+                        <div class="carrito-acciones-total"> <!--Muestra el precio total del carrito.-->
+                            <p>Total: </p>
+                            <p id="total">$0</p>
+                        </div>
+                        <a class="carrito-acciones-comprar" id="carrito-acciones-comprar" href="./pago.html">Comprar ahora</a>
+                    </div>
+                </div>
+                <p class="carrito-comprado disabled" id="carrito-comprado">Muchas gracias por tu compra. <i class="bi bi-emoji-smile"></i></p><!--Mensaje de compra exitosa.-->
+            </div>
+            <!--Sección Perfil de la Empresa.-->
+            <section id="panel-perfil" class="panel-info active">
+                <p>"Lezgar Boutique" en Huajuapan de León se presenta como un espacio de moda contemporánea que busca vestir a sus clientes con estilo y versatilidad, adecuándose al clima y al dinamismo de la ciudad. Su colección se centra en prendas y accesorios cuidadosamente seleccionados, como enterizos elegantes, lencería delicada y piezas de mezclilla con toques distintivos, reflejando una estética moderna y atrevida. Además de ropa, la tienda podría ofrecer una gama de accesorios únicos, como bolsos con estampados frutales o diseños clásicos adornados con perlas, y joyería dorada que complementa sus atuendos. El ambiente de la tienda probablemente es luminoso y acogedor, diseñado para ofrecer una experiencia de compra personalizada, donde los clientes pueden explorar las últimas tendencias y encontrar piezas que refuercen su individualidad, siempre manteniendo un ojo en la calidad y la comodidad para el día a día en Huajuapan.</p>
+                <p>'</p>
+                <p>Es un espacio de moda fresco y contemporáneo en Huajuapan de León, diseñado para la mujer que busca un estilo que fusione las últimas tendencias con la autenticidad de la cultura Mixteca. Nos especializamos en curar prendas y accesorios de calidad y duraderos, que ofrecen comodidad y estilo urbano, mientras incorporan sutiles toques locales a través de colaboraciones artesanales o paletas de colores inspiradas en la región. Nuestra propuesta de valor se centra en ofrecer asesoramiento personalizado y crear una experiencia de compra cercana, con un ambiente acogedor que integra elementos naturales y artesanales, buscando ser más que una tienda, un punto de conexión para amantes de la moda y la cultura local en Huajuapan, vendiendo no solo ropa, sino una forma de expresión que celebra la identidad.</p>
+            </section>
+            <!--Sección Politicas de privacidad.-->
+            <section id="panel-politicas" class="panel-info disabled">
+                <h3>Políticas de Envío.</h3>
+                    <p>1. Cobertura. Realizamos envíos a todo el país. En algunos casos, también ofrecemos entregas locales o recogida en tienda.</p>
+                    <p>2. Tiempo de Entrega:</p>
+                    <p>- Envíos locales: entre [1 a 3 días hábiles.</p>
+                    <p>- Envíos nacionales: entre [3 a 7 días hábiles]. Los plazos son estimados y pueden variar según la empresa de mensajería.</p>
+                    <p>3. Costos de Envío:</p>
+                    <p>- El costo del envío se calcula al finalizar la compra.</p>
+                    <p>- En compras superiores a $300.00, el envío es gratis.</p>
+                    <p>- También ofrecemos la opción de retiro en tienda sin costo adicional.</p>
+                    <p>4. Seguimiento del Pedido. Una vez confirmado tu pago, te enviaremos un número de seguimiento para que puedas rastrear tu pedido.</p>
+                    <p>5. Retrasos o Problemas con el Envío No nos responsabilizamos por retrasos causados por la empresa de mensajería. Sin embargo, te ayudaremos a gestionar cualquier inconveniente que surja.</p>
+                <p>'</p>
+                <h3>Politicas de Devoluciones.</h3>
+                    <p>1. Cambios. Aceptamos cambios dentro de los [5 a 10 días hábiles] después de haber recibido tu compra, siempre que:</p>
+                    <p>- El producto esté en perfectas condiciones.</p>
+                    <p>- No haya sido usado ni lavado.</p>
+                    <p>- Conserve etiquetas y empaque original.</p>
+                    <p>- Presentes tu comprobante de compra.</p>
+                    <p>2. Devoluciones. Solo se aceptan devoluciones por:</p>
+                    <p>- Producto defectuoso.</p>
+                    <p>- Error en el envío (talla o artículo incorrecto).</p>
+                    <p>- En estos casos, puedes optar por: Cambio del producto Nota de crédito Reembolso total (si el cambio no es posible).</p>
+                    <p>3. Procedimiento. Para gestionar un cambio o devolución, escríbenos a 953 161 4555 con la siguiente información:</p>
+                    <p>- Número de pedido.</p>
+                    <p>- Motivo del cambio o devolución.</p>
+                    <p>- Fotos del producto.</p>
+                    <p>4. Costos de Envío por Cambios/Devoluciones:</p>
+                    <p>- Si el error fue nuestro (producto defectuoso o incorrecto), cubrimos los costos.</p>
+                    <p>- Si deseas cambiar por talla o preferencia personal, el cliente asume el costo del envío.</p>
+            </section>
+            <!--Sección Condiciones-->
+            <section id="panel-condiciones" class="panel-info disabled">
+                <h3>Politicas de Privacidad.</h3>
+                    <p>1. Recopilación de Datos. Recopilamos información personal como nombre, dirección, correo electrónico, número de teléfono y detalles de pago cuando realizas una compra o te suscribes a nuestras promociones.</p>
+                    <p>2. Uso de la Información. Utilizamos tu información para:</p>
+                    <p>- Procesar pedidos.</p>
+                    <p>- Gestionar envíos.</p>
+                    <p>- Ofrecer atención al cliente.</p>
+                    <p>- Enviarte novedades o promociones (si has dado tu consentimiento).</p>
+                    <p>3. Protección de la Información. Tomamos medidas razonables para proteger tus datos contra pérdida, uso indebido o acceso no autorizado.</p>
+                    <p>4. Compartir Información. No vendemos ni compartimos tu información personal con terceros, salvo en los siguientes casos:</p>
+                    <p>- Para cumplir con obligaciones legales.</p>
+                    <p>- Para procesar pagos (por ejemplo, pasarelas de pago seguras).</p>
+                    <p>- Para realizar envíos mediante empresas de mensajería.</p>
+                    <p>5. Derechos del Usuario. Tienes derecho a acceder, corregir o eliminar tus datos personales. Puedes solicitarlo escribiéndonos.</p>
+                    <p>6. Uso de Cookies (para tiendas online). Nuestro sitio puede utilizar cookies para mejorar tu experiencia. Puedes desactivar las cookies desde la configuración de tu navegador.</p>
+                <p>'</p>
+                <h3>Condiciones y Políticas de Lezgar.</h3>
+                    <p>1. Información General. Este sitio web (o negocio) es operado por Lezgar. Al utilizar nuestros servicios, realizar una compra o navegar por nuestras plataformas, aceptas los siguientes términos y condiciones.</p>
+                    <p>2. Productos y Servicios. Todos nuestros productos están sujetos a disponibilidad. Nos reservamos el derecho de modificar, discontinuar o cambiar precios sin previo aviso.</p>
+                    <p>3. Compras y Pagos. Los precios están expresados en moneda MX e incluyen impuestos según lo requerido por la ley. Aceptamos los siguientes métodos de pago: Efectivo, transferencia, tarjetas, etc.</p>
+                    <p>4. Envíos y Entregas. Ofrecemos envíos a todo el país. Los tiempos de entrega estimados varían según la ubicación y la disponibilidad del producto. No nos hacemos responsables por retrasos atribuibles a terceros (como empresas de mensajería).</p>
+                    <p>5. Cambios y Devoluciones. Se aceptan cambios dentro de los 5 días posteriores a la compra, siempre que el producto no haya sido usado y conserve sus etiquetas. No se realizan devoluciones de dinero salvo por defectos de fábrica comprobables.</p>
+                    <p>6. Propiedad Intelectual. Todo el contenido de nuestras plataformas (imágenes, logotipos, textos) es propiedad de Lezgar y está protegido por derechos de autor.</p>
+                    <p>7. Modificaciones. Nos reservamos el derecho de actualizar estos términos en cualquier momento. Se recomienda revisarlos periódicamente.</p>
+            </section>
+        </div>
+        </main>
+    </div>
+    <script src="./js/main.js"></script> <!--Vinculación con main.js-->
+</body>
+</html>
